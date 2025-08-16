@@ -1,0 +1,33 @@
+GET http://localhost:3001/
+###
+
+POST http://localhost:3001/login/
+Content-Type: application/json
+
+{
+  "name": "Rahul"
+}
+
+
+
+
+###
+POST http://localhost:3001/messages/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJuYW1lIjoiUmFodWwiLCJpYXQiOjE3NTUxODE5OTh9.0urKgvIFjtkEUY4ciZ33EKn-fifU0unbBQUL7hvIOA4
+
+{
+    "content": "Happy Independence!"
+}
+
+
+
+
+
+###
+GET http://localhost:3001/my-messages/ 
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJuYW1lIjoiUmFodWwiLCJpYXQiOjE3NTUxNjY0NTd9.qC0Av2ZwjC66_frILqvUejxzf9XlpC7xKKl5Y6tr5Ys
+
+###
+POST http://localhost:3001/messages/4/like
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJuYW1lIjoiUmFodWwiLCJpYXQiOjE3NTUwMDU2NzF9.1hbCZQ0HarXY11wnItsBADXn_nw1GBe8blk5sRIE55s
